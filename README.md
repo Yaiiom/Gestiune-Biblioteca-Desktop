@@ -9,7 +9,7 @@ Repository-ul conține proiectarea interfeței grafice (prototip Figma), modelar
 | **Profesor** | Nebunelea Diana |
 | **Elev** | Uzun Dumitru, grupa P-2521 |
 | **Instituția** | CEITI |
-| **Prototip Figma** | 🔗 [Deschide prototipul interactiv](https://www.figma.com/LINK-CATRE-PROTOTIP) |
+| **Prototip Figma** | 🔗 [Deschide prototipul interactiv](https://www.figma.com/proto/RroumYafrLMaBbYgBJD0vi/Gestionarea-unei-biblioteci-%E2%80%94-Uzun-Dumitru?node-id=1-2&starting-point-node-id=1%3A2) |
 
 ---
 
@@ -53,7 +53,7 @@ Catalog ──[+ Carte nouă]──────────▶ Modal carte nouă
 Catalog ──[Împrumut / Retur]──────▶ Împrumut / Retur ──[Înapoi la catalog]────────▶ Catalog
 ```
 
-🔗 Link prototip: **https://www.figma.com/LINK-CATRE-PROTOTIP**
+🔗 Link prototip: **https://www.figma.com/proto/RroumYafrLMaBbYgBJD0vi/Gestionarea-unei-biblioteci-%E2%80%94-Uzun-Dumitru?node-id=1-2&starting-point-node-id=1%3A2**
 📄 Export: [`prototype/prototip-figma.pdf`](prototype/prototip-figma.pdf)
 
 ![Catalogul principal](prototype/01-catalog-carti.png)
