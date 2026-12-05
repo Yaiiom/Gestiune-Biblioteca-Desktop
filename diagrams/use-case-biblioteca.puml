@@ -1,0 +1,42 @@
+@startuml use-case-biblioteca
+title Diagrama cazurilor de utilizare — „Gestionarea unei biblioteci”
+left to right direction
+skinparam packageStyle rectangle
+skinparam actorStyle default
+
+actor "Bibliotecar" as Bib
+actor "Administrator" as Adm
+actor "Cititor" as Cit
+
+Adm --|> Bib
+
+rectangle "Aplicația desktop BiblioDesk" {
+  usecase "Autentificare în sistem" as UC1
+  usecase "Căutare și filtrare cărți" as UC2
+  usecase "Înregistrare carte nouă" as UC3
+  usecase "Editare / ștergere carte" as UC4
+  usecase "Înregistrare împrumut" as UC5
+  usecase "Înregistrare retur" as UC6
+  usecase "Gestionare cititori" as UC7
+  usecase "Generare rapoarte" as UC8
+  usecase "Verificare cititor" as UC9
+  usecase "Calcul penalitate" as UC10
+  usecase "Gestionare utilizatori" as UC11
+}
+
+Bib -- UC1
+Bib -- UC2
+Bib -- UC3
+Bib -- UC4
+Bib -- UC5
+Bib -- UC6
+Bib -- UC7
+Bib -- UC8
+Adm -- UC11
+
+UC5 -- Cit
+UC6 -- Cit
+
+UC5 ..> UC9 : <<include>>
+UC10 ..> UC6 : <<extend>>
+@enduml
