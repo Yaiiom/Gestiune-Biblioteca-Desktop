@@ -1,0 +1,19 @@
+# Sistem de operare
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editoare
+.vscode/
+.idea/
+*.swp
+
+# Build .NET (pentru etapa de implementare)
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Baza de date locală
+*.db-journal
